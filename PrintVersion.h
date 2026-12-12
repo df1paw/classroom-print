@@ -9,4 +9,4 @@
 #define CLASSROOMPRINT_VERSION_STRING "1.0.0"
 
 // Address of the project page, shown in the info window. Empty = no link.
-#define CLASSROOMPRINT_PROJECT_URL ""
+#define CLASSROOMPRINT_PROJECT_URL "https://github.com/df1paw/classroom-print"
