@@ -1,0 +1,4 @@
+// pdfium.dll and its licences are part of the plugin DLL (see PdfRender::extractEmbedded).
+// Resource ids: 101 = pdfium.dll, 102 = THIRD-PARTY-LICENSES.txt
+101 RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/redist/pdfium.dll"
+102 RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/redist/THIRD-PARTY-LICENSES.txt"

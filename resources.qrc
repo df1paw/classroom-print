@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/classroom-print">
+        <!-- PNG, not SVG: Veyon's Windows deployment has no Qt SVG icon engine (see Classroom Guard). -->
+        <file>print.png</file>
+        <file alias="LICENSE.txt">LICENSE</file>
+    </qresource>
+</RCC>

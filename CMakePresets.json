@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 21,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "MinGW Makefiles",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "qt6-v49",
+      "inherits": "base",
+      "displayName": "Veyon 4.9.x - 4.10.x (Qt 6)",
+      "binaryDir": "${sourceDir}/build-qt6",
+      "cacheVariables": {
+        "WITH_QT6": "ON",
+        "VEYON_TARGET_VERSION": "4.9.0"
+      }
+    },
+    {
+      "name": "qt6-v411",
+      "inherits": "base",
+      "displayName": "Veyon 4.11.x (Qt 6)",
+      "binaryDir": "${sourceDir}/build-qt6-v411",
+      "cacheVariables": {
+        "WITH_QT6": "ON",
+        "VEYON_TARGET_VERSION": "4.11.4"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "qt6-v49",
+      "configurePreset": "qt6-v49"
+    },
+    {
+      "name": "qt6-v411",
+      "configurePreset": "qt6-v411"
+    }
+  ]
+}

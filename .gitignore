@@ -1,0 +1,16 @@
+# Build output (binaries are published as GitHub Release assets, not committed)
+/build/
+/build-*/
+/dist/
+*.o
+*.obj
+
+# Test programs
+/print_capture_cli*.exe
+/tools/pe_tool.exe
+
+# Editor / OS
+.vscode/
+.idea/
+*.user
+Thumbs.db
